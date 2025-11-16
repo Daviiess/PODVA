@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PODVA — Empowering Accounting Students</title>
+  <meta name="description" content="PODVA — mentorship, software training and career events for accounting students." />
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header class="site-header container">
+    <a class="brand" href="index.html">
+      <img src="assets/icon-mentorship.png" alt="PODVA logo" class="logo">
+      <span class="brand-name">PODVA</span>
+    </a>
+    <nav class="site-nav">
+      <a href="about.html">About</a>
+      <a href="mentorship.html">Mentorship</a>
+      <a href="training.html">Training</a>
+      <a href="events.html">Events</a>
+      <a href="contact.html" class="btn small">Contact</a>
+      <a href="index.html#signup" class="btn primary">Get Started</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Open menu" onclick="toggleMobileNav()">☰</button>
+  </header>
+
+  <!-- Mobile nav -->
+  <div id="mobileNav" class="mobile-nav">
+    <a href="about.html">About</a>
+    <a href="mentorship.html">Mentorship</a>
+    <a href="training.html">Training</a>
+    <a href="events.html">Events</a>
+    <a href="contact.html">Contact</a>
+    <a href="index.html#signup" class="btn primary">Get Started</a>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-left">
+        <h1>Empowering Accounting Students</h1>
+        <p class="lead">Mentorship • Software training • Career events — building ethical, job-ready accountants.</p>
+        <div class="hero-cta">
+          <a href="index.html#signup" class="btn primary">Get Started</a>
+          <a href="#how" class="btn outline">How it works</a>
+        </div>
+        <div class="stats">
+          <div><strong>120+</strong><span>mentors</span></div>
+          <div><strong>3,500+</strong><span>students</span></div>
+          <div><strong>25</strong><span>partner schools</span></div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img src="assets/icon-mentorship.png" alt="Hero image" class="hero-image">
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="how" class="container features">
+      <h2 class="section-title">What we do</h2>
+      <div class="feature-grid">
+        <article class="card">
+          <img src="assets/icon-mentorship.png" alt="Mentorship" class="card-icon">
+          <h3>Ethical Mentorship</h3>
+          <p>Guidance from vetted mentors on integrity, real-world dilemmas and professional judgement.</p>
+        </article>
+        <article class="card">
+          <img src="assets/icon-software.png" alt="Software Training" class="card-icon">
+          <h3>Software Training</h3>
+          <p>Hands-on modules: QuickBooks, Sage, Tally, Excel & audit tools — earn badges as you complete modules.</p>
+        </article>
+        <article class="card">
+          <img src="assets/icon-events.png" alt="Career Events" class="card-icon">
+          <h3>Career Events</h3>
+          <p>Workshops, job fairs and networking events to connect students with employers and internships.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Featured modules -->
+    <section class="container modules">
+      <h2 class="section-title">Featured modules</h2>
+      <div class="module-grid">
+        <div class="module-card">
+          <div class="badge">2h</div>
+          <h4>QuickBooks Basics</h4>
+          <p>Intro to QuickBooks: setup, invoicing & reporting.</p>
+        </div>
+        <div class="module-card">
+          <div class="badge">3h</div>
+          <h4>Excel for Accounting</h4>
+          <p>Financial templates, pivot tables, and analyses.</p>
+        </div>
+        <div class="module-card">
+          <div class="badge">1.5h</div>
+          <h4>Fraud Awareness</h4>
+          <p>Identifying red flags and ethical decision-making practice.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Events -->
+    <section class="container events">
+      <h2 class="section-title">Upcoming events</h2>
+      <div class="event-grid">
+        <div class="event-card">
+          <div class="event-date">Nov 1</div>
+          <h4>Career Fair — Lagos</h4>
+          <p>Meet employers, apply for internships.</p>
+          <a class="btn small primary" href="events.html">Register</a>
+        </div>
+        <div class="event-card">
+          <div class="event-date">Dec 4</div>
+          <h4>Ethics Workshop</h4>
+          <p>Practical scenarios and case discussions.</p>
+          <a class="btn small primary" href="events.html">Register</a>
+        </div>
+        <div class="event-card">
+          <div class="event-date">Jan 12</div>
+          <h4>Networking Mixer</h4>
+          <p>Build professional connections on campus.</p>
+          <a class="btn small primary" href="events.html">Register</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section id="signup" class="cta-section">
+      <div class="container cta-inner">
+        <h2>Join PODVA — start building ethics & skills today</h2>
+        <a href="contact.html" class="btn primary large">Get Started</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <img src="assets/icon-mentorship.png" alt="logo" class="footer-logo">
+        <p class="small">Ethics • Skills • Employability</p>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="mentorship.html">Mentorship</a>
+        <a href="training.html">Training</a>
+        <a href="events.html">Events</a>
+      </div>
+      <div>
+        <p class="small">© <span id="year"></span> PODVA</p>
+      </div>
+    </div>
+  </footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>

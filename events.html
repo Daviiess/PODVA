@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Events — PODVA</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header container">
+  <a class="brand" href="index.html"><img src="assets/icon-mentorship.png" alt="logo" class="logo"><span class="brand-name">PODVA</span></a>
+  <nav class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="mentorship.html">Mentorship</a>
+    <a href="training.html">Training</a>
+    <a href="events.html" class="active">Events</a>
+    <a href="contact.html" class="btn small">Contact</a>
+    <a href="index.html#signup" class="btn primary">Get Started</a>
+  </nav>
+  <button class="nav-toggle" aria-label="Open menu" onclick="toggleMobileNav()">☰</button>
+</header>
+<div id="mobileNav" class="mobile-nav">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="mentorship.html">Mentorship</a>
+  <a href="training.html">Training</a>
+  <a href="events.html">Events</a>
+  <a href="contact.html">Contact</a>
+  <a href="index.html#signup" class="btn primary">Get Started</a>
+</div>
+
+<main class="container" style="padding-top:36px;">
+  <h1>Events</h1>
+  <p class="lead">Register for upcoming workshops, fairs and webinars.</p>
+
+  <div class="event-grid">
+    <div class="event-card">
+      <div class="event-date">Nov 1</div>
+      <h4>Career Fair — Lagos</h4>
+      <p>Meet employers & recruiters.</p>
+      <a class="btn small primary" href="#">Register</a>
+    </div>
+
+    <div class="event-card">
+      <div class="event-date">Dec 4</div>
+      <h4>Ethics Workshop (Online)</h4>
+      <p>Interactive case studies and live Q&A.</p>
+      <a class="btn small primary" href="#">Register</a>
+    </div>
+
+    <div class="event-card">
+      <div class="event-date">Jan 12</div>
+      <h4>Networking Mixer</h4>
+      <p>Campus networking & career tips.</p>
+      <a class="btn small primary" href="#">Register</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div><img src="assets/icon-mentorship.png" alt="logo" class="footer-logo"><p class="small">Ethics • Skills • Employability</p></div>
+    <div class="footer-links"><a href="index.html">Home</a><a href="training.html">Training</a></div>
+    <div><p class="small">© <span id="year-events"></span> PODVA</p></div>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>
